@@ -1,0 +1,5 @@
+blinker==1.7.0
+setuptools==80.9.0
+python-dotenv==1.2.1
+selenium-wire==5.1.0
+selenium==4.38.0
